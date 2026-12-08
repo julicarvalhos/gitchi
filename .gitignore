@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Tauri / Electron
+node_modules/
+dist/
+target/
+
+# local pet state
+*.db
+*.sqlite
+state.json
+
+# editor / OS
+.vscode/
+.idea/
+.DS_Store
+.env
